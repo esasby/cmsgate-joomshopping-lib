@@ -133,10 +133,7 @@ class CmsConnectorJoomshopping extends CmsConnectorJoomla
     {
         return new CmsConnectorDescriptor(
             "cmsgate-joomshopping-lib",
-            new VersionDescriptor(
-                "v1.15.0",
-                "2021-01-12"
-            ),
+            new VersionDescriptor("v1.15.0", "2021-01-12"),
             "Cmsgate Joomshopping connector",
             "https://bitbucket.esas.by/projects/CG/repos/cmsgate-joomshopping-lib/browse",
             VendorDescriptor::esas(),
